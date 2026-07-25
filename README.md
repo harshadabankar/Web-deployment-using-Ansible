@@ -30,7 +30,7 @@ Instead of manually installing Nginx and copying website files to each server, A
 Web-Deployment-Using-Ansible/
 │
 ├── inventory
-├── server.yaml
+├── playbook.yaml
 └── README.md
 ```
 
