@@ -72,14 +72,14 @@ The inventory file defines the managed nodes.
 ```ini
 [nodes]
 
-ansible_node1 ansible_host=<Public-IP-1>
-ansible_node2 ansible_host=<Public-IP-2>
+worker_node1 ansible_host=<Public-IP-1>
+worker_node2 ansible_host=<Public-IP-2>
 
-ansible_node1 ansible_user=ubuntu
-ansible_node2 ansible_user=ubuntu
+worker_node1 ansible_user=ubuntu
+worker_node2 ansible_user=ubuntu
 
 [all:vars]
-ansible_ssh_private_key_file=/home/ubuntu/private_key
+ansible_ssh_private_key_file=/home/ubuntu/ansible_key
 ```
 
 ---
